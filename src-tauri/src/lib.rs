@@ -82,7 +82,7 @@ pub fn run() {
 use tauri::Manager;
 
 /// Build the shared HTTP client, adding the mkcert local CA if present.
-/// This allows self-signed certs from `mkcert` (e.g. volvogpt.local) to be
+/// This allows self-signed certs from `mkcert` (e.g. my-app.local) to be
 /// trusted without disabling certificate verification entirely.
 fn build_http_client() -> Result<reqwest::Client, reqwest::Error> {
     let mut builder = reqwest::Client::builder()
